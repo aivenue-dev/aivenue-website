@@ -3,9 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aivenue — AI coding agents for your IDE and terminal</title>
-<meta name="description" content="Work with Aivenue in VS Code, JetBrains, your terminal, and CI. Choose your models, connect tools, and customize your coding agent.">
+<title>Aivenue | Open-source AI coding agent for VS Code, JetBrains &amp; CLI</title>
+<meta name="description" content="Use Aivenue to edit code, run tests, and review changes in VS Code, JetBrains, your terminal, or CI. Choose your own AI models, tools, and project rules.">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://aivenue.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aivenue">
+<meta property="og:url" content="https://aivenue.dev/">
+<meta property="og:title" content="Aivenue | Open-source AI coding agent for VS Code, JetBrains &amp; CLI">
+<meta property="og:description" content="Use Aivenue to edit code, run tests, and review changes in VS Code, JetBrains, your terminal, or CI. Choose your own AI models, tools, and project rules.">
+<meta property="og:image" content="https://aivenue.dev/media/aivenue.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aivenue, an open-source AI coding agent for VS Code, JetBrains, and the terminal">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://aivenue.dev/#website",
+      "url": "https://aivenue.dev/",
+      "name": "Aivenue",
+      "inLanguage": "en",
+      "about": {"@id": "https://aivenue.dev/#software"}
+    },
+    {
+      "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+      "@id": "https://aivenue.dev/#software",
+      "name": "Aivenue",
+      "url": "https://aivenue.dev/",
+      "description": "Open-source AI coding agent for VS Code, JetBrains IDEs, the terminal, and CI pipelines.",
+      "applicationCategory": "DeveloperApplication",
+      "codeRepository": "https://github.com/aivenue-dev/aivenue",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "softwareHelp": {"@type": "CreativeWork", "url": "https://docs.aivenue.dev/"},
+      "image": "https://aivenue.dev/media/aivenue.png"
+    }
+  ]
+}
+</script>
 <link rel="icon" href="assets/mark.svg">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
@@ -19,7 +58,7 @@
 <main>
 <section class="hero">
 <canvas aria-hidden="true"></canvas>
-<h1>AI coding agents<br>on your terms<span>.</span></h1>
+<h1>AI coding agents <br>on your terms<span>.</span></h1>
 <p>Bring your own models, tools, and rules to Aivenue. <br>Build in your editor, your terminal, or your CI pipeline.</p>
 <div class="actions"><a class="button" href="https://docs.aivenue.dev/ide-extensions/install">Get started <svg><use href="#arrow"/></svg></a><a class="button secondary" href="https://github.com/aivenue-dev/aivenue"><svg><use href="#github"/></svg>View on GitHub</a></div>
 <div class="switch" role="group" aria-label="Workflow examples">
@@ -33,12 +72,12 @@
 </div>
 </section>
 <section id="workflows"><h2>One agent, wherever you code.</h2>
-<article><h3>In your terminal</h3><div>Ask Aivenue to trace a bug, edit files, and run tests. Review commands as you go, right from the command line.<a href="https://docs.aivenue.dev/cli/quickstart">Start with the CLI →</a></div></article>
-<article><h3>In your editor</h3><div>Get inline completions, ask questions about selected code, or hand a multi-file change to Agent mode in VS Code or JetBrains.<a href="https://docs.aivenue.dev/ide-extensions/quick-start">Set up your editor →</a></div></article>
-<article><h3>In your pipeline</h3><div>Pipe a diff or a failed build log into Aivenue. Use headless mode to run a task and pass its output to the next step.<a href="https://docs.aivenue.dev/cli/headless-mode">Explore headless mode →</a></div></article>
+<article><h3>Aivenue CLI</h3><div>Ask Aivenue to trace a bug, edit files, and run tests. Review commands as you go, right from the command line.<a href="https://docs.aivenue.dev/cli/quickstart">Start with the CLI →</a></div></article>
+<article><h3>VS Code and JetBrains</h3><div>Get inline completions, ask questions about selected code, or hand a multi-file change to Agent mode in VS Code or JetBrains.<a href="https://docs.aivenue.dev/ide-extensions/quick-start">Set up your editor →</a></div></article>
+<article><h3>CI/CD automation</h3><div>Pipe a diff or a failed build log into Aivenue. Use headless mode to run a task and pass its output to the next step.<a href="https://docs.aivenue.dev/cli/headless-mode">Explore headless mode →</a></div></article>
+<article><h3>Models and tools</h3><div>Choose a model for each task, connect tools through MCP servers, and set project rules that guide how Aivenue writes code.<a href="https://docs.aivenue.dev/customize/overview">Customize your agent →</a></div></article>
+<article><h3>About Aivenue</h3><div>Aivenue is an open-source AI coding agent and a community fork of Continue. You can inspect the code, build the extensions, or contribute fixes on GitHub.<a href="https://github.com/aivenue-dev/aivenue">Explore the Aivenue source code →</a></div></article>
 </section>
 </main>
 <footer><span class="brand"><img src="assets/mark.svg" alt="">Aivenue</span><a href="https://docs.aivenue.dev/customize/overview">Customization</a><a href="https://docs.aivenue.dev/">Docs</a><a href="https://github.com/aivenue-dev/aivenue">GitHub</a></footer>
 </body></html>
-
-
