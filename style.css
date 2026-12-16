@@ -1,0 +1,50 @@
+@font-face{font-family:Geist;src:url(assets/geist.woff2)}
+@font-face{font-family:Mono;src:url(assets/mono.woff2)}
+*{box-sizing:border-box}
+body{margin:0;color:#171518;font:15px Geist,Arial,sans-serif}
+a,button{display:inline-flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font:inherit;font-weight:500;cursor:pointer}
+a:hover,button:hover{color:#a90e38}
+:focus-visible{outline:3px solid #ee577f;outline-offset:4px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+header{border-bottom:1px solid #eee}
+nav,footer{max-width:1220px;margin:auto;padding:0 5%;height:76px;display:flex;align-items:center;gap:32px;font-size:14px}
+nav a:first-child,footer .brand{margin-right:auto}
+.brand{display:flex;align-items:center;font-size:25px;font-weight:600;letter-spacing:-.055em;gap:5px}.brand img{width:31px}
+.button{background:#181719;color:white;border-radius:9px;padding:0 21px;height:48px;gap:12px;transition:background .2s}
+.button:hover{background:#a90e38;color:white}
+nav .button{height:38px;padding:0 15px}
+.hero{text-align:center;position:relative;isolation:isolate;padding:clamp(64px,8vh,105px) 18px 78px;overflow:hidden}
+canvas{position:absolute;bottom:0;left:0;width:100%;height:650px;z-index:-1;image-rendering:pixelated}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(46px,6.6vw,94px);line-height:1.01;font-weight:600;letter-spacing:-.068em}
+h1 span,article a{color:#a90e38}
+p{font-size:clamp(16px,1.5vw,20px);letter-spacing:-.025em;color:#615c60;line-height:1.5;margin:24px auto 28px}
+.actions,.switch{display:flex;justify-content:center;gap:12px}
+.secondary{background:white;border:1px solid #dcd9da;color:#171518}
+.secondary:hover{background:#fff3f6;color:#a90e38}
+.switch{margin:56px auto 16px;gap:4px;background:#ffffffed;width:fit-content;padding:4px;border:1px solid #22101919;border-radius:12px}
+button{border:none;background:none;border-radius:8px;padding:8px 17px;font-size:14px;color:#625b60}
+button[aria-pressed=true]{background:#231e22;color:white}
+.window{width:min(760px,100%);margin:auto;text-align:left;background:#171619;color:#f6f3f5;border:1px solid #42383e;box-shadow:0 0 0 6px #ffffff42,0 22px 55px #34051b40;border-radius:15px;overflow:hidden;font:14px/1.8 Mono,monospace}
+.bar{background:#222124;border-bottom:1px solid #ffffff12;height:45px;display:flex;align-items:center;gap:7px;padding:0 18px;position:relative}
+.bar span{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;color:#c3bec3;font-size:12px}
+i{border-radius:50%;width:11px;height:11px;background:#ff655e}
+i+i{background:#ffc04d}i:last-of-type{background:#55cb65}
+#demo{padding:25px 30px;min-height:290px;white-space:pre-wrap;overflow-wrap:anywhere}
+b{color:#ff789d;font-weight:500}em{color:#87d8a4;font-style:normal}small{font:inherit;color:#aaa5ae}
+#workflows{max-width:1000px;padding:105px 6%;margin:auto}
+h2{font-size:clamp(36px,4vw,56px);letter-spacing:-.055em;font-weight:550;margin-bottom:50px;line-height:1.1}
+article{border-top:1px solid #e6e3e5;padding:32px 0;display:grid;grid-template-columns:40% 1fr;color:#625b60;font-size:17px;line-height:1.6}
+h3{font-size:25px;color:#171518;font-weight:550;letter-spacing:-.04em}
+article a{display:block;margin-top:12px;font-size:15px;width:fit-content}
+article a:hover{text-decoration:underline}
+footer{border-top:1px solid #eee;height:100px}
+@media(max-width:680px){
+.wide{display:none}nav,footer{gap:15px;height:66px;font-size:13px}.brand{font-size:20px;gap:3px}.brand img{width:24px}nav .button{padding:0 12px}nav .button svg{display:none}
+.hero{padding:56px 14px}p{max-width:370px}p br{display:none}p br:after{content:" "}
+.actions{gap:8px}.actions a{padding:0 13px;font-size:14px;gap:7px}
+.switch{margin-top:42px}button{padding:8px 12px}
+.window{font-size:12px}#demo{padding:20px 15px;min-height:315px}.bar span{font-size:10px}i{width:8px;height:8px}.bar{padding:0 11px;gap:4px}
+article{display:block}h3{margin-bottom:10px}#workflows{padding:65px 6%}footer{flex-wrap:wrap;height:auto;padding-block:28px}}
+
+@media(max-width:680px){canvas{height:510px}h1{font-size:clamp(39px,11.8vw,60px)}}
